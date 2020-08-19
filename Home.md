@@ -14,5 +14,5 @@ We're recording the user events on GUI, our module 'recorder' register the actio
 
 After performed the steps and captured the result as an image, the user can finally playback the test. The module 'Player' will be in action and access the artifacts generate to reproduces every user's action. 
 
-When the playback reaches the checkpoint, the Verifier is started to find on the Screen if the image captured during the test is visible. At this point we have the GUI test result and the Verifier will pass this result throught the Testlink API for our Testlink system.  
+When the playback reaches the checkpoint, the V module 'Verifier' is started to find on the screen whether the image captured during the test is visible. At this point we have the GUI test result and the Verifier will pass this result throught the Testlink API for our Testlink system.  
   
